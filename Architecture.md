@@ -229,3 +229,7 @@ Transcription and conversion settings:
 - [[Quick-Start]] — Get running quickly
 - [[Skills-Overview]] — AI content generation details
 - [[FAQ]] — Common issues and solutions
+
+---
+
+*For more detail, see [docs/architecture.md](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/main/docs/architecture.md) in the main repo.*

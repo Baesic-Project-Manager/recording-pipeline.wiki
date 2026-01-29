@@ -33,7 +33,7 @@ export AI_API_KEY="your-api-key-here"
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/[username]/recording-pipeline.git
+git clone https://github.com/Baesic-Project-Manager/recording-pipeline.git
 cd recording-pipeline
 ```
 

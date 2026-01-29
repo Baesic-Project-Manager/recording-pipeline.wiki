@@ -198,8 +198,8 @@ The transcription server handles one recording at a time (GPU constraint). Howev
 
 ## Still Stuck?
 
-1. Check the [Lessons Learned](../lessons-learned/) directory in the main repo
-2. Open an issue on GitHub with:
+1. Check the [Lessons Learned](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/main/lessons-learned) directory in the main repo
+2. Open an [issue on GitHub](https://github.com/Baesic-Project-Manager/recording-pipeline/issues) with:
    - Error message
    - Command you ran
    - Relevant config snippets
