@@ -148,8 +148,21 @@ print(torch.cuda.get_device_name(0))  # Should show your GPU
 
 ---
 
+## Getting Help
+
+### Discussions vs Issues
+
+| Use... | For... |
+|--------|--------|
+| **[Discussions](https://github.com/Baesic-Project-Manager/recording-pipeline/discussions)** | Questions, troubleshooting help, sharing custom skills |
+| **Issues** | Bug reports, error messages, specific feature requests |
+
+---
+
 ## Next Steps
 
 - [[Architecture]] — Understand how the system works
 - [[Skills-Overview]] — Learn about AI content generation
+- [[Configuration-Reference]] — Detailed config options
+- [[Custom-Skills]] — Build your own skills
 - [[FAQ]] — Troubleshoot common issues
