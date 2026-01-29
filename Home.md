@@ -71,4 +71,4 @@ recording-pipeline/
 
 - Check the [[FAQ]] for common issues
 - Review [Lessons Learned](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/main/lessons-learned) in the main repo
-- Open an [issue on GitHub](https://github.com/Baesic-Project-Manager/recording-pipeline/issues) for bugs or feature requests
+- Start a [discussion on GitHub](https://github.com/Baesic-Project-Manager/recording-pipeline/discussions) for questions or ideas
