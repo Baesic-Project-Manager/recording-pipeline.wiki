@@ -232,4 +232,4 @@ Transcription and conversion settings:
 
 ---
 
-*For more detail, see [docs/architecture.md](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/main/docs/architecture.md) in the main repo.*
+*For more detail, see [docs/architecture.md](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/master/docs/architecture.md) in the main repo.*

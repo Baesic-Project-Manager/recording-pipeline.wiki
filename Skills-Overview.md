@@ -168,4 +168,4 @@ Skills run in parallel, so total time is approximately the longest single skill,
 
 ---
 
-*For detailed skill specifications, see [docs/skills/](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/main/docs/skills) in the main repo.*
+*For detailed skill specifications, see [docs/skills/](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/master/docs/skills) in the main repo.*

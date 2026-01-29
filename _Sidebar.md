@@ -13,9 +13,9 @@
 ---
 
 **Repo Docs**
-- [Configuration](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/main/docs/configuration.md)
-- [Capture Automation](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/main/docs/capture-automation.md)
-- [Lessons Learned](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/main/lessons-learned)
+- [Configuration](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/master/docs/configuration.md)
+- [Capture Automation](https://github.com/Baesic-Project-Manager/recording-pipeline/blob/master/docs/capture-automation.md)
+- [Lessons Learned](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/master/lessons-learned)
 
 ---
 
