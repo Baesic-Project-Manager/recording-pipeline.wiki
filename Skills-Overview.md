@@ -43,6 +43,10 @@ KEY TOPICS:
 • Risk register components
 ```
 
+> **Screenshot:** Sample `_YT_DESC.txt` output
+>
+> *Screenshot placeholder — will show actual YouTube description file with chapters formatted for copy/paste.*
+
 **Guidelines:**
 - First chapter always at 0:00
 - Aim for one chapter every 5-10 minutes
@@ -80,6 +84,10 @@ Next session we'll dive into stakeholder management...
 
 **Tone:** Conversational, supportive, encouraging
 
+> **Screenshot:** Sample `_BB_RECAP.md` output
+>
+> *Screenshot placeholder — will show formatted LMS announcement ready for posting.*
+
 ---
 
 ## Promise Detector
@@ -113,6 +121,10 @@ Next session we'll dive into stakeholder management...
 - "I'll get that to you..."
 - "Let me find that and..."
 - "I'll follow up with..."
+
+> **Screenshot:** Sample `_PROMISES.json` output
+>
+> *Screenshot placeholder — will show JSON output with detected promises.*
 
 ---
 

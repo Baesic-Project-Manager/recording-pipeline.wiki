@@ -4,6 +4,16 @@ Get the recording pipeline running in minutes.
 
 ---
 
+## Video Demo
+
+> **"Pipeline Demo" (3-5 min)** — Watch the pipeline process a recording and generate all outputs.
+>
+> *Video coming soon — will be embedded here when available.*
+>
+> The video shows: Raw recording input, pipeline execution, output file generation, and YouTube chapters in action.
+
+---
+
 ## Prerequisites
 
 ### 1. Install Required Software

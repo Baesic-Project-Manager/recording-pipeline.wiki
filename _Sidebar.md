@@ -5,6 +5,7 @@
 **Getting Started**
 - [[Quick-Start]]
 - [[Configuration-Reference]]
+- [[Troubleshooting]]
 - [[FAQ]]
 
 **Reference**
@@ -13,6 +14,10 @@
 
 **Extensibility**
 - [[Custom-Skills]]
+
+**Integrations**
+- [[OBS-Setup]]
+- [[Discord-Webhooks]]
 
 ---
 
