@@ -74,18 +74,7 @@ Edit `config/folder_structure.json`:
 }
 ```
 
-### Step 3: Start the Transcription Server
-
-```bash
-python scripts/transcribe.py --serve --port 8000
-```
-
-Verify it's running:
-```bash
-curl http://localhost:8000/health
-```
-
-### Step 4: Process Your First Recording
+### Step 3: Process Your First Recording
 
 ```bash
 python scripts/run_pipeline.py "recording.mkv" \
@@ -124,27 +113,38 @@ Process all recordings in staging:
 python scripts/classify_recording.py --scan-staging
 ```
 
-### Retry Failed Jobs
+### Reprocess After Failure
+
+If a job fails partway through, delete the job ticket and rerun:
 
 ```bash
-# Preview what would be retried
-python scripts/run_pipeline.py --retry-failed --dry-run
+# Remove the failed job ticket
+rm job_tickets/recording_name.json
 
-# Actually retry
-python scripts/run_pipeline.py --retry-failed
+# Reprocess
+python scripts/run_pipeline.py "recording.mkv" --course COURSE1 --module C1M1
+```
+
+Use `--skip-transcribe` if transcription already completed:
+
+```bash
+python scripts/run_pipeline.py "recording.mkv" --skip-transcribe
 ```
 
 ---
 
 ## Verify Your Setup
 
-### Check Pipeline Health
+### Check Dependencies
 
 ```bash
-# Transcription server
-curl http://localhost:8000/health
+# Verify Python version (need 3.10+)
+python --version
 
-# AI API (test prompt)
+# Verify faster-whisper installed
+python -c "import faster_whisper; print('faster-whisper OK')"
+
+# Verify prompts load
 python -c "from scripts.prompts import SKILL_PROMPTS; print('Prompts loaded OK')"
 ```
 

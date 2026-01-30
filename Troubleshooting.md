@@ -216,17 +216,14 @@ Rate limit exceeded
 
 **Solutions:**
 
-1. **Wait and retry:** Rate limits typically reset within minutes
+1. **Wait and retry:** Rate limits typically reset within minutes. Simply rerun the command.
 
-2. **Enable automatic retry:**
+2. **Use `--skip-transcribe`** if transcription completed before rate limit:
    ```bash
-   python scripts/run_pipeline.py recording.mkv --retry-on-rate-limit
+   python scripts/run_pipeline.py recording.mkv --skip-transcribe
    ```
 
-3. **Reduce concurrency:**
-   ```bash
-   python scripts/run_pipeline.py recording.mkv --max-concurrent-skills 1
-   ```
+3. **Process recordings sequentially** rather than in parallel to reduce API load.
 
 ---
 
@@ -315,14 +312,15 @@ Rate limit exceeded
    ffprobe -v error -show_entries format=duration recording.mkv
    ```
 
-2. **Re-extract audio:**
+2. **Re-extract audio manually and transcribe:**
    ```bash
    ffmpeg -i recording.mkv -vn -acodec pcm_s16le audio.wav
+   python scripts/transcribe.py audio.wav
    ```
 
-3. **Process in segments:**
+3. **Try a smaller Whisper model** (uses less memory):
    ```bash
-   python scripts/run_pipeline.py recording.mkv --segment-length 1800
+   python scripts/transcribe.py recording.mkv --model medium
    ```
 
 ---
@@ -404,15 +402,15 @@ Rate limit exceeded
    cat job_tickets/recording_name.json
    ```
 
-2. **Run with `--retry-failed` to resume:**
-   ```bash
-   python scripts/run_pipeline.py --retry-failed
-   ```
-
-3. **Delete job ticket and reprocess from scratch:**
+2. **Delete job ticket and reprocess:**
    ```bash
    rm job_tickets/recording_name.json
-   python scripts/run_pipeline.py recording.mkv
+   python scripts/run_pipeline.py recording.mkv --course COURSE1 --module C1M1
+   ```
+
+3. **Use `--skip-transcribe`** if transcription completed:
+   ```bash
+   python scripts/run_pipeline.py recording.mkv --skip-transcribe
    ```
 
 ---
@@ -429,14 +427,14 @@ Rate limit exceeded
 
 1. **Check job ticket timestamps:**
    ```bash
-   cat job_tickets/recording_name.json | grep -i timestamp
+   cat job_tickets/recording_name.json
    ```
 
 2. **Delete duplicates, keep most recent**
 
 3. **Prevent future duplicates:**
-   - Use `--skip-existing` flag
-   - Let job tickets track completion
+   - Check for existing job ticket before running
+   - Use `--dry-run` to preview before processing
 
 ---
 

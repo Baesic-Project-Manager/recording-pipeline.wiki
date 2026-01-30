@@ -17,7 +17,6 @@
 
 **Integrations**
 - [[OBS-Setup]]
-- [[Discord-Webhooks]]
 
 ---
 

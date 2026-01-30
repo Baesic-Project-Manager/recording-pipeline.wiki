@@ -11,7 +11,7 @@ The system follows a **capture → transcribe → transform** pattern:
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │  CAPTURE                                                            │
-│  OBS Recording → Scene Switcher → Discord: "New Recording"          │
+│  OBS Recording → Staging Folder                                     │
 └─────────────────────────────────────────────────────────────────────┘
                                 │
                                 ▼
@@ -73,27 +73,29 @@ The system follows a **capture → transcribe → transform** pattern:
 **Steps:**
 1. **Archive** — Move recording to module folder with canonical name
 2. **Job Ticket** — Create tracking file for progress/failure recovery
-3. **Transcribe** — Submit to FastAPI server
+3. **Transcribe** — Run faster-whisper transcription (GPU-accelerated)
 4. **Convert** — Transform SRT to clean text (filler removal)
 5. **Skills** — Run AI content generation (parallel)
-6. **Verify** — Confirm all outputs exist
+6. **Review** — Interactive approval of outputs (unless `--skip-review`)
 
 ---
 
-### 3. Transcription Server
+### 3. Transcription
 
 **File:** `transcribe.py`
 
 **Technology:**
 - faster-whisper (CTranslate2 backend)
-- large-v3 model
+- large-v3 model (configurable)
 - CUDA acceleration
 
 **Performance:** ~6x realtime on RTX 3080 (1-hour recording ≈ 10 minutes)
 
-**Endpoints:**
-- `POST /transcribe` — Submit recording
-- `GET /health` — Server status
+**Usage:**
+```bash
+python scripts/transcribe.py recording.mkv
+python scripts/transcribe.py recording.mkv --model medium --prompt gpm
+```
 
 ---
 
@@ -176,8 +178,10 @@ Each pipeline run creates a job ticket for tracking and recovery:
 ```
 
 **Recovery:**
+Delete the job ticket and rerun with `--skip-transcribe` if transcription completed:
 ```bash
-python run_pipeline.py --retry-failed
+rm job_tickets/recording_name.json
+python scripts/run_pipeline.py recording.mkv --skip-transcribe
 ```
 
 ---
