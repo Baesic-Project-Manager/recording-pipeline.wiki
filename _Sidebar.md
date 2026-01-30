@@ -26,6 +26,6 @@
 - [Lessons Learned](https://github.com/Baesic-Project-Manager/recording-pipeline/tree/master/lessons-learned)
 
 **Ecosystem**
-- [How the Repos Connect](https://github.com/Matticus34/teaching-at-scale/wiki/Ecosystem-Overview)
+- [How the Repos Connect](https://github.com/Baesic-Project-Manager/teaching-at-scale/wiki/Ecosystem-Overview)
 - [curriculum-dev-kit](https://github.com/Baesic-Project-Manager/curriculum-dev-kit)
-- [teaching-at-scale](https://github.com/Matticus34/teaching-at-scale)
+- [teaching-at-scale](https://github.com/Baesic-Project-Manager/teaching-at-scale)
